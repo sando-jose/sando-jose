@@ -51,17 +51,7 @@
 ✅ In-browser editing for real-time design control  
 ✅ Generated, interactive front-end code from natural language prompts  
 
-🔗 [Live Demo](#) *presscss.com*
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical" alt="Top Languages" />
-</div>
+🔗 [Live Demo](#presscss.com)
 
 ---
 
@@ -73,4 +63,4 @@
 
 ---
 
-⚡ **Fun fact:** I’ve coordinated 40+ associates on an Amazon floor and built full-stack apps — operations + code is my superpower.
+⚡ **Fun fact:** I’ve coordinated 40+ associates on an Amazon floor at BTR9! 
